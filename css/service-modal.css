@@ -52,6 +52,10 @@ body.modal-open { overflow: hidden; }
   .modal-scroll { scrollbar-width: thin; scrollbar-color: var(--green) transparent; }
 }
 
+/* No green ring around the close button */
+.modal-close:focus,
+.modal-close:focus-visible { outline: none; }
+
 /* Pop-up: hide the scroll bar (the content still scrolls with the mouse wheel, touch and keyboard) */
 /* .modal-scroll { scrollbar-width: none; }
 .modal-scroll::-webkit-scrollbar { display: none; } */
